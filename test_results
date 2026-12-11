@@ -1,0 +1,39 @@
+test_assign_analyst (__main__.TestAssignUpdateSearch.test_assign_analyst) ... ok
+test_assign_unknown_analyst_rejected (__main__.TestAssignUpdateSearch.test_assign_unknown_analyst_rejected) ... ok
+test_invalid_request_id_rejected (__main__.TestAssignUpdateSearch.test_invalid_request_id_rejected) ... ok
+test_invalid_status_rejected (__main__.TestAssignUpdateSearch.test_invalid_status_rejected) ... ok
+test_overdue_detection (__main__.TestAssignUpdateSearch.test_overdue_detection) ... ok
+test_search_matches_fields (__main__.TestAssignUpdateSearch.test_search_matches_fields) ... ok
+test_summary_counts_by_status (__main__.TestAssignUpdateSearch.test_summary_counts_by_status) ... ok
+test_update_status (__main__.TestAssignUpdateSearch.test_update_status) ... ok
+test_view_all_sorted (__main__.TestAssignUpdateSearch.test_view_all_sorted) ... ok
+test_create_flow_rejects_bad_date_then_accepts (__main__.TestConsoleMenu.test_create_flow_rejects_bad_date_then_accepts) ... ok
+test_full_session_end_to_end (__main__.TestConsoleMenu.test_full_session_end_to_end) ... ok
+test_invalid_menu_selection (__main__.TestConsoleMenu.test_invalid_menu_selection) ... ok
+test_create_request_with_unique_sequential_id (__main__.TestCreateAndValidate.test_create_request_with_unique_sequential_id) ... ok
+test_invalid_date_rejected (__main__.TestCreateAndValidate.test_invalid_date_rejected) ... ok
+test_invalid_priority_and_type_rejected (__main__.TestCreateAndValidate.test_invalid_priority_and_type_rejected) ... ok
+test_record_fields_stored (__main__.TestCreateAndValidate.test_record_fields_stored) ... ok
+test_required_fields_rejected (__main__.TestCreateAndValidate.test_required_fields_rejected) ... ok
+test_blank_answers_keep_current_values (__main__.TestEditAnalyst.test_blank_answers_keep_current_values) ... ok
+test_edit_persists_after_restart (__main__.TestEditAnalyst.test_edit_persists_after_restart) ... ok
+test_invalid_email_rejected_and_unchanged (__main__.TestEditAnalyst.test_invalid_email_rejected_and_unchanged) ... ok
+test_menu_edit_option_reachable (__main__.TestEditAnalyst.test_menu_edit_option_reachable) ... ok
+test_no_analysts_message (__main__.TestEditAnalyst.test_no_analysts_message) ... ok
+test_unknown_analyst_reported (__main__.TestEditAnalyst.test_unknown_analyst_reported) ... ok
+test_update_email_and_speciality (__main__.TestEditAnalyst.test_update_email_and_speciality) ... ok
+test_corrupt_file_is_handled (__main__.TestPersistence.test_corrupt_file_is_handled) ... ok
+test_data_survives_restart (__main__.TestPersistence.test_data_survives_restart) ... ok
+test_missing_file_is_handled (__main__.TestPersistence.test_missing_file_is_handled) ... ok
+test_new_id_continues_after_reload (__main__.TestPersistence.test_new_id_continues_after_reload) ... ok
+test_saved_file_is_valid_json (__main__.TestPersistence.test_saved_file_is_valid_json) ... ok
+test_analyst_inherits_from_user (__main__.TestUserClasses.test_analyst_inherits_from_user) ... ok
+test_empty_name_rejected (__main__.TestUserClasses.test_empty_name_rejected) ... ok
+test_invalid_email_rejected (__main__.TestUserClasses.test_invalid_email_rejected) ... ok
+test_polymorphism_get_details (__main__.TestUserClasses.test_polymorphism_get_details) ... ok
+test_user_stores_name_and_email (__main__.TestUserClasses.test_user_stores_name_and_email) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.041s
+
+OK
